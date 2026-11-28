@@ -1739,7 +1739,7 @@
   "energy_uj": 500.0,
   "energy_raw": "≥500 µJ",
   "lens_mm": 18.0,
-  "iface": "RS-422 in the specification table; TTL/RS-422 alternatives i",
+  "iface": "Selectable TTL (3.3 V logic) or RS-422; confirm ordered variant",
   "supply": "DC 12 V",
   "weight_g": 400.0,
   "dimensions": "125 × 100 × 70 mm",
