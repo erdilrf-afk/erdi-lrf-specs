@@ -10,6 +10,7 @@ This matrix currently documents 62 models; the Zenodo record is the frozen versi
 
 ## Start here
 
+- [Qualification documents](https://specs.erdilrf.com/documentation): which documents exist, which are conditional, and which we do not hold
 - [Evaluate on two free samples](https://specs.erdilrf.com/evaluation): what we send, what we ask, and how we read your bench results
 - [Model matrix (all 62 models)](https://specs.erdilrf.com/models/): one comparable table — wavelength, max range, accuracy, rate, mass, interface.
 - [Selector](https://specs.erdilrf.com/selector): filter by wavelength, range, mass, interface, rate.
