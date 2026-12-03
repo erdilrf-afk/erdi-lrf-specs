@@ -7,15 +7,24 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
+      # 2026-12-03 修：**不再 grep "STATUS: OK"**。
+      # 页面是部署时生成的静态页，部署间隔里那句状态不会变：
+      # Mac 夜里停几小时 → 页面冻结在"STALE" → 每小时误报一次；
+      # 反过来页面冻结在"OK" → 真停了也不报。
+      # **正确做法是看 tick 时间戳的年龄**，不看我部署时写的那句话。
       - name: fetch health page
         run: |
           set +e
           BODY=$(curl -sSL --max-time 30 -A "Mozilla/5.0" https://specs.erdilrf.com/health)
           CODE=$?
-          echo "$BODY" | tail -20
           if [ $CODE -ne 0 ]; then echo "::error::health page unreachable (curl=$CODE)"; exit 1; fi
-          if ! echo "$BODY" | grep -q "STATUS: OK"; then
-            echo "::error::ERDI scheduler looks stale - Mac may be off or tick stopped"
+          TICK=$(echo "$BODY" | sed -n 's/.*last scheduler tick: *\([0-9T:-]*\).*/\1/p' | head -1)
+          echo "tick=$TICK"
+          if [ -z "$TICK" ]; then echo "::error::health page has no tick timestamp"; exit 1; fi
+          AGO=$(( ( $(date -u +%s) - $(date -u -d "${TICK}Z" +%s) ) / 60 ))
+          echo "minutes since last tick: $AGO"
+          if [ "$AGO" -gt 180 ]; then
+            echo "::error::ERDI scheduler stale - last tick ${AGO} minutes ago (Mac may be off)"
             exit 1
           fi
-          echo "health OK"
+          echo "health OK (${AGO} min since tick)"
