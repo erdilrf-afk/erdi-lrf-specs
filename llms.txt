@@ -1,6 +1,6 @@
 # ERDI LRF Specs
 
-> Specification and selection resource for ERDI laser rangefinder modules: 62 models (905 nm, 940 nm and 1535 nm), published measuring ranges with the manufacturer's verbatim test conditions where published, interfaces, mass, and an open JSON/CSV dataset. No prices are published; quotes by email.
+> Specification and selection resource for ERDI laser rangefinder modules: 62 models (905 nm, 940 nm and 1535 nm), published measuring ranges with the manufacturer's verbatim test conditions where published, interfaces, mass, and an open JSON/CSV dataset. Unit prices and online ordering: https://erdilrf.com/models/ (official store); volume quotes by email.
 
 Contact: specs@erdilrf.com · Manufacturer: https://erdilrf.com · Canonical base: https://specs.erdilrf.com
 
@@ -10,8 +10,9 @@ This matrix currently documents 62 models; the Zenodo record is the frozen versi
 
 ## Start here
 
+- [Product catalogue, one PDF, all models](https://specs.erdilrf.com/docs/ERDI-product-catalog-2026-12.pdf): condition beside every range, no prices, for forwarding
 - [Qualification documents](https://specs.erdilrf.com/documentation): which documents exist, which are conditional, and which we do not hold
-- [Evaluate on two free samples](https://specs.erdilrf.com/evaluation): what we send, what we ask, and how we read your bench results
+- [Evaluate one unit](https://specs.erdilrf.com/evaluation): ordered online at erdilrf.com, what we ask, and how we read your bench results
 - [Model matrix (all 62 models)](https://specs.erdilrf.com/models/): one comparable table — wavelength, max range, accuracy, rate, mass, interface.
 - [Selector](https://specs.erdilrf.com/selector): filter by wavelength, range, mass, interface, rate.
 - [Distributor terms](https://specs.erdilrf.com/distributors): what we provide resellers — evaluation unit, no minimum order, datasheets with test conditions, engineer support, territory policy, civil-only scope.
