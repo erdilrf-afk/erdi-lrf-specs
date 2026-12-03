@@ -1,17 +1,17 @@
 name: health-watch
 on:
   schedule:
-    - cron: "17 * * * *"
+    - cron: "17 */6 * * *"
   workflow_dispatch:
 jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      # 2026-12-03 修：**不再 grep "STATUS: OK"**。
-      # 页面是部署时生成的静态页，部署间隔里那句状态不会变：
-      # Mac 夜里停几小时 → 页面冻结在"STALE" → 每小时误报一次；
-      # 反过来页面冻结在"OK" → 真停了也不报。
-      # **正确做法是看 tick 时间戳的年龄**，不看我部署时写的那句话。
+      # 2026-12-03 重写：这个检查**只能回答"这台 Mac 最近一天有没有在跑"**，回答不了"现在是否在跑"。
+      # 原因：`/health` 是**部署时生成的静态页**；tick 时间戳只在部署时刷新。
+      # 之前 grep "STATUS: OK" 是错的（部署间隔里那句话不变 → 夜里误报、真停了也可能不报）；
+      # 换成看 tick 年龄，但阈值必须是"按天"而不是"按小时"，否则同样是误报。
+      # 现在：**每 6 小时跑一次；tick 超过 26 小时 → 报警**。要"分钟级"监控需要动态端点，目前没有。
       - name: fetch health page
         run: |
           set +e
@@ -21,10 +21,10 @@ jobs:
           TICK=$(echo "$BODY" | sed -n 's/.*last scheduler tick: *\([0-9T:-]*\).*/\1/p' | head -1)
           echo "tick=$TICK"
           if [ -z "$TICK" ]; then echo "::error::health page has no tick timestamp"; exit 1; fi
-          AGO=$(( ( $(date -u +%s) - $(date -u -d "${TICK}Z" +%s) ) / 60 ))
-          echo "minutes since last tick: $AGO"
-          if [ "$AGO" -gt 180 ]; then
-            echo "::error::ERDI scheduler stale - last tick ${AGO} minutes ago (Mac may be off)"
+          AGO=$(( ( $(date -u +%s) - $(date -u -d "${TICK}Z" +%s) ) / 3600 ))
+          echo "hours since last page generation: $AGO"
+          if [ "$AGO" -gt 26 ]; then
+            echo "::error::page not regenerated for ${AGO}h - Mac may be off or deploys stopped"
             exit 1
           fi
-          echo "health OK (${AGO} min since tick)"
+          echo "health OK (${AGO}h since last regeneration)"
