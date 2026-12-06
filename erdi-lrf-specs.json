@@ -1330,7 +1330,7 @@
   "wl_label": "1535 nm",
   "range_max_m": 8000.0,
   "range_min_m": 20,
-  "range_condition": "Under visibility > 12 km and relative humidity < 60%, tested against a 0.3-reflectivity panel (or equivalent",
+  "range_condition": "Vehicle (2.3 m × 4.6 m): ≥ 8,000 m Human (0.5 m × 1.7 m): ≥ 4,500 m (design guarantee) Small object (0.2 m × 0.3 m): ≥ 2,600 m (design guarantee)",
   "accuracy_m": 2.0,
   "accuracy_raw": "≤ ±2 m",
   "rate_hz": 10.0,
