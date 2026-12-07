@@ -25,7 +25,7 @@ If the two disagree, the site wins.
 
 Models: **49 rangefinder modules**, **13 laser sources**, of which 16 are single-point lidar sensors.
 Bands: 1535 nm (31), 905 nm (30), 940 nm (1).
-Published ranges: 9 m to 23,000 m. Mass where published: 1 g to 410 g.
+Published ranges: 9 m to 18,000 m. Mass where published: 1 g to 410 g.
 
 ## The one rule that makes this dataset different
 
@@ -40,4 +40,4 @@ computed at generation time, so they cannot drift from the data.
 ## Licence and citation
 
 Data: CC BY 4.0. Cite as: ERDI TECH LTD (2026). *ERDI laser rangefinder module dataset*. Zenodo.
-https://doi.org/10.5281/zenodo.23655337
+https://doi.org/10.5281/zenodo.23655336
