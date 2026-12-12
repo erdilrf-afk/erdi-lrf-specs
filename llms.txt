@@ -22,7 +22,18 @@ This matrix currently documents 62 models; the Zenodo record is the frozen versi
 - [1535 nm laser rangefinder modules](https://specs.erdilrf.com/1535nm-laser-rangefinder-module/): the eye-safe band in one page — every model, the condition behind each range, interfaces and the questions that decide the part.
 - [Selection guide](https://specs.erdilrf.com/guide/selection-guide): six decisions in constraint order.
 - [1535 nm vs 905 nm](https://specs.erdilrf.com/guide/1535nm-vs-905nm): why the wavelengths differ in pulse energy, mass, rate and cost.
-- [Interfaces](https://specs.erdilrf.com/guide/interfaces-and-integration): UART/TTL vs RS-422, trigger timing, power, apertures.
+- [Range in fog](https://specs.erdilrf.com/guide/rangefinder-range-in-fog): why 905 nm and 1535 nm fog extinction is nearly equal, the two way transmission table by visibility, and what 1535 nm actually buys (energy inside Class 1).
+- [Beam divergence and aperture](https://specs.erdilrf.com/guide/beam-divergence-and-aperture): spot size at range for each model that publishes a divergence, receiver aperture, and the integration mistakes that throw away range.
+- [Accuracy and the error budget](https://specs.erdilrf.com/guide/accuracy-and-error-budget): what ±1 m means at the target, how resolution differs from accuracy, and how errors add up.
+- [Detectors: silicon vs InGaAs](https://specs.erdilrf.com/guide/detectors-silicon-vs-ingaas): why 905 nm uses silicon and 1535 nm needs InGaAs, and what that does to noise, cost and supply.
+- [Interfaces and integration](https://specs.erdilrf.com/guide/interfaces-and-integration): UART/TTL vs RS-422, trigger timing, power, apertures.
+- [Serial protocol questions](https://specs.erdilrf.com/guide/serial-protocol-questions): the frames that differ between firmware revisions, and what to confirm before wiring.
+- [Testing a module](https://specs.erdilrf.com/guide/testing-a-module): how to measure range on a bench so the figure is comparable to a datasheet.
+- [ArduPilot rangefinder integration](https://specs.erdilrf.com/guide/ardupilot-rangefinder-integration): serial laser rangefinders on Pixhawk-class autopilots, parameters and orientation.
+- [Laser safety for integrators](https://specs.erdilrf.com/guide/laser-safety-for-integrators): what a module's class does and does not cover once it is inside your product.
+- [Prices explained](https://specs.erdilrf.com/guide/rangefinder-prices-explained): where the cost sits in a module, and why unit prices are published on erdilrf.com rather than here.
+- [RFQ template](https://specs.erdilrf.com/guide/rfq-template): the six fields that let a supplier answer a rangefinder enquiry without three rounds of email.
+trigger timing, power, apertures.
 - [FAQ](https://specs.erdilrf.com/faq) · [Contact](https://specs.erdilrf.com/contact)
 
 ## Buyer answers (direct question → direct answer)
