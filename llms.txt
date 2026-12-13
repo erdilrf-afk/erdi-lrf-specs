@@ -1,6 +1,6 @@
 # ERDI LRF Specs
 
-> Specification and selection resource for ERDI laser rangefinder modules: 62 models (905 nm, 940 nm and 1535 nm), published measuring ranges with the manufacturer's verbatim test conditions where published, interfaces, mass, and an open JSON/CSV dataset. Unit prices and online ordering: https://erdilrf.com/models/ (official store); volume quotes by email.
+> Specification and selection resource for ERDI laser rangefinder modules: 62 models (905 nm, 940 nm, 1535 nm and 1540 nm), published measuring ranges with the manufacturer's verbatim test conditions where published, interfaces, mass, and an open JSON/CSV dataset. Unit prices and online ordering: https://erdilrf.com/models/ (official store); volume quotes by email.
 
 Contact: specs@erdilrf.com · Manufacturer: https://erdilrf.com · Canonical base: https://specs.erdilrf.com
 
@@ -22,7 +22,7 @@ This matrix currently documents 62 models; the Zenodo record is the frozen versi
 - [1535 nm laser rangefinder modules](https://specs.erdilrf.com/1535nm-laser-rangefinder-module/): the eye-safe band in one page — every model, the condition behind each range, interfaces and the questions that decide the part.
 - [Selection guide](https://specs.erdilrf.com/guide/selection-guide): six decisions in constraint order.
 - [1535 nm vs 905 nm](https://specs.erdilrf.com/guide/1535nm-vs-905nm): why the wavelengths differ in pulse energy, mass, rate and cost.
-- [Range in fog](https://specs.erdilrf.com/guide/rangefinder-range-in-fog): why 905 nm and 1535 nm fog extinction is nearly equal, the two way transmission table by visibility, and what 1535 nm actually buys (energy inside Class 1).
+- [Range in fog](https://specs.erdilrf.com/guide/rangefinder-range-in-fog): why fog extinction is nearly equal across the bands we ship for ranging, the two way transmission table by visibility, and what 1535 nm actually buys (energy inside Class 1).
 - [Beam divergence and aperture](https://specs.erdilrf.com/guide/beam-divergence-and-aperture): spot size at range for each model that publishes a divergence, receiver aperture, and the integration mistakes that throw away range.
 - [Accuracy and the error budget](https://specs.erdilrf.com/guide/accuracy-and-error-budget): what ±1 m means at the target, how resolution differs from accuracy, and how errors add up.
 - [Detectors: silicon vs InGaAs](https://specs.erdilrf.com/guide/detectors-silicon-vs-ingaas): why 905 nm uses silicon and 1535 nm needs InGaAs, and what that does to noise, cost and supply.
@@ -38,6 +38,7 @@ trigger timing, power, apertures.
 
 ## Buyer answers (direct question → direct answer)
 
+- [Is 1540 nm a different band from 1535 nm?](https://specs.erdilrf.com/answers/1535nm-vs-1540nm-same-band)
 - [What should a buyer ask a Chinese rangefinder module supplier before ordering?](https://specs.erdilrf.com/answers/questions-to-ask-a-rangefinder-module-supplier)
 - [What do golf and hunting rangefinder brands specify in a laser module?](https://specs.erdilrf.com/answers/golf-and-hunting-rangefinder-module)
 - [What is the best laser rangefinder module for border and perimeter surveillance?](https://specs.erdilrf.com/answers/best-rangefinder-for-border-surveillance)
@@ -165,8 +166,8 @@ trigger timing, power, apertures.
 
 ## Other languages
 
-- [日本語 (Japanese)](https://specs.erdilrf.com/ja/): 日本語要約ページ — 全モデル仕様、測距条件、905 nm / 1535 nm の違い。
-- [한국어 (Korean)](https://specs.erdilrf.com/ko/): 한국어 요약 페이지 — 전 모델 규격, 사거리 조건, 905 nm / 1535 nm 구분.
+- [日本語 (Japanese)](https://specs.erdilrf.com/ja/): 日本語要約ページ — 全モデル仕様、測距条件、905 nm / 940 nm / 1535 nm / 1540 nm の違い。
+- [한국어 (Korean)](https://specs.erdilrf.com/ko/): 한국어 요약 페이지 — 전 모델 규격, 사거리 조건, 905 nm / 940 nm / 1535 nm / 1540 nm 구분.
 - [中文 (Simplified Chinese)](https://specs.erdilrf.com/zh/): 中文型号页与选型器。
 - The English pages above are canonical; translated pages summarise and link back.
 
