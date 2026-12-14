@@ -182,4 +182,4 @@ trigger timing, power, apertures.
 ## Optional
 
 - [Full text index for LLMs](https://specs.erdilrf.com/llms-full.txt)
-- [Manufacturer site](https://erdilrf.com?utm_source=macmini&utm_medium=llms-txt&utm_campaign=lrf-specs)
+- [Manufacturer site](https://erdilrf.com?utm_source=specs.erdilrf.com&utm_medium=llms-txt&utm_campaign=lrf-specs)
